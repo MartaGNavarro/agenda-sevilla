@@ -1,0 +1,106 @@
+
+/* Agenda Cultural Sevilla: cartelera de azulejo y albero. */
+:root{
+  --bg:#f6f7f9; --surface:#ffffff; --ink:#16233a; --muted:#5b6678; --line:#dde2ea;
+  --azulejo:#1d4fa3; --azulejo-soft:#e5ecf8; --albero:#d9a21b; --albero-soft:#fbf1d6;
+  --ok:#1f7a4d; --warn:#b26a00; --bad:#b3261e;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --text:"Inter",ui-sans-serif,system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1520; --surface:#162030; --ink:#e8edf5; --muted:#9aa6b8; --line:#26324a;
+  --azulejo:#7fa6ea; --azulejo-soft:#1c2b47; --albero:#e9b93f; --albero-soft:#2e2712;
+  --ok:#5cc28d; --warn:#e3a54a; --bad:#ef7f77; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1520; --surface:#162030; --ink:#e8edf5; --muted:#9aa6b8; --line:#26324a;
+  --azulejo:#7fa6ea; --azulejo-soft:#1c2b47; --albero:#e9b93f; --albero-soft:#2e2712;
+  --ok:#5cc28d; --warn:#e3a54a; --bad:#ef7f77; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--text);font-size:15px;line-height:1.5}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
+header.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;border-bottom:3px solid var(--azulejo);padding-bottom:14px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,44px);line-height:1;margin:0;letter-spacing:-.02em;text-wrap:balance}
+h1 span{color:var(--azulejo)}
+.sub{color:var(--muted);margin:6px 0 0;max-width:62ch}
+.tabs{display:flex;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px}
+.tabs button{border:0;background:transparent;color:var(--ink);font:600 14px var(--text);padding:8px 14px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--azulejo);color:var(--surface)}
+.tabs button:focus-visible,.chip:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--albero);outline-offset:2px}
+.aviso{margin:14px 0 0;background:var(--albero-soft);border-left:4px solid var(--albero);padding:10px 14px;font-size:13.5px;color:var(--ink)}
+.filtros{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:14px 10px;display:grid;gap:10px;border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.fila{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search],select{font:14px var(--text);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-width:0}
+input[type=search]{flex:1 1 220px}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);font:500 13px var(--text);padding:6px 11px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.cuenta{font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.encurso{margin-top:18px}
+.encurso h2,.dia h2,.sim h2{font-family:var(--display);font-weight:700;font-size:20px;margin:0 0 10px;letter-spacing:-.01em}
+.carrusel{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+.largo{flex:0 0 250px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--albero);border-radius:6px;padding:10px 12px}
+.largo b{display:block;font-size:14px;line-height:1.3}
+.largo small{color:var(--muted);display:block;margin-top:4px}
+.dias{display:grid;gap:22px;margin-top:22px}
+.dia{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:start}
+.fecha{position:sticky;top:150px;text-align:left;border-right:2px solid var(--line);padding-right:10px}
+.fecha .dn{font-family:var(--mono);text-transform:uppercase;font-size:12px;color:var(--azulejo);letter-spacing:.06em}
+.fecha .num{font-family:var(--display);font-weight:800;font-size:40px;line-height:1}
+.fecha .mes{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.actos{display:grid;gap:8px;min-width:0}
+.acto{display:grid;grid-template-columns:56px 1fr;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
+.hora{font-family:var(--mono);font-size:13px;color:var(--muted);padding-top:2px}
+.acto h3{margin:0;font-size:15.5px;font-weight:600;line-height:1.3}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:4px;font-size:13px;color:var(--muted)}
+.cat{font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--azulejo);background:var(--azulejo-soft);padding:1px 7px;border-radius:4px}
+.meta a{color:var(--azulejo)}
+.nota{font-size:12px;color:var(--warn)}
+.vacio{padding:40px 0;color:var(--muted)}
+/* Página de estado */
+.sim{display:grid;gap:26px;margin-top:20px}
+.sim>*{min-width:0}
+[hidden]{display:none!important}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px}
+.kpi .v{font-family:var(--display);font-weight:800;font-size:32px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi .l{font-size:13px;color:var(--muted)}
+.estim{border:2px dashed var(--albero);border-radius:8px;padding:14px 16px;background:var(--albero-soft)}
+.estim .v{font-family:var(--display);font-weight:800;font-size:30px}
+.tabla{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:13.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+td.n{font-family:var(--mono);text-align:right;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;white-space:nowrap}
+.p-ok{background:color-mix(in srgb,var(--ok) 16%,transparent);color:var(--ok)}
+.p-parcial{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}
+.p-bloq,.p-sin{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
+.barras{display:grid;gap:8px}
+.barra{display:grid;grid-template-columns:170px 1fr 48px;gap:10px;align-items:center;font-size:13.5px}
+.barra .t{height:14px;background:var(--line);border-radius:3px;overflow:hidden}
+.barra .t i{display:block;height:100%;background:var(--azulejo)}
+.barra .n{font-family:var(--mono);text-align:right}
+.hallazgos{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.hallazgos li{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 14px}
+.hallazgos b{display:block}
+p.pie{color:var(--muted);font-size:13px;max-width:70ch}
+@media (max-width:560px){
+  .dia{grid-template-columns:1fr}
+  .fecha{position:static;border-right:0;border-bottom:2px solid var(--line);display:flex;gap:8px;align-items:baseline;padding-bottom:4px}
+  .fecha .num{font-size:28px}
+  .barra{grid-template-columns:110px 1fr 40px}
+}
+@media (prefers-reduced-motion:no-preference){.acto{transition:border-color .15s}.acto:hover{border-color:var(--azulejo)}}
+
+body{margin:0}
+a.largo{color:inherit;text-decoration:none}
+a.largo:hover b{color:var(--azulejo)}
+.tabs a{display:inline-block;color:var(--ink);font:600 14px var(--text);padding:8px 14px;border-radius:999px;text-decoration:none}
+.tabs a[aria-current="page"]{background:var(--azulejo);color:var(--surface)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:13px}
+footer a{color:var(--azulejo)}
+.serie{display:flex;align-items:flex-end;gap:3px;height:160px;border-bottom:1px solid var(--line);padding-top:8px}
+.serie span{flex:1 1 0;background:var(--azulejo);border-radius:2px 2px 0 0;min-width:4px;position:relative}
+.serie span:hover{background:var(--albero)}
+.ejes{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:4px}

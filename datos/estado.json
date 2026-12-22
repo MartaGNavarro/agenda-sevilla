@@ -1,0 +1,533 @@
+{
+ "generado": "2026-12-21T13:24:43+01:00",
+ "total": 196,
+ "fuentes_verificadas": 396,
+ "fuentes_rastreadas": 90,
+ "fuentes_sin_lector": 242,
+ "fuentes_con_actos": 20,
+ "fuentes_con_error": 41,
+ "serie": [
+  {
+   "fecha": "2026-11-18",
+   "actos": 370,
+   "fuentes": 30,
+   "errores": 43
+  },
+  {
+   "fecha": "2026-11-19",
+   "actos": 399,
+   "fuentes": 34,
+   "errores": 42
+  },
+  {
+   "fecha": "2026-11-20",
+   "actos": 379,
+   "fuentes": 33,
+   "errores": 44
+  },
+  {
+   "fecha": "2026-11-21",
+   "actos": 316,
+   "fuentes": 32,
+   "errores": 53
+  },
+  {
+   "fecha": "2026-11-22",
+   "actos": 309,
+   "fuentes": 32,
+   "errores": 54
+  },
+  {
+   "fecha": "2026-11-23",
+   "actos": 369,
+   "fuentes": 34,
+   "errores": 60
+  },
+  {
+   "fecha": "2026-11-24",
+   "actos": 371,
+   "fuentes": 34,
+   "errores": 42
+  },
+  {
+   "fecha": "2026-11-25",
+   "actos": 378,
+   "fuentes": 31,
+   "errores": 52
+  },
+  {
+   "fecha": "2026-11-26",
+   "actos": 377,
+   "fuentes": 33,
+   "errores": 44
+  },
+  {
+   "fecha": "2026-11-27",
+   "actos": 376,
+   "fuentes": 33,
+   "errores": 54
+  },
+  {
+   "fecha": "2026-11-28",
+   "actos": 377,
+   "fuentes": 34,
+   "errores": 59
+  },
+  {
+   "fecha": "2026-11-29",
+   "actos": 354,
+   "fuentes": 33,
+   "errores": 55
+  },
+  {
+   "fecha": "2026-11-30",
+   "actos": 347,
+   "fuentes": 31,
+   "errores": 42
+  },
+  {
+   "fecha": "2026-12-02",
+   "actos": 358,
+   "fuentes": 27,
+   "errores": 53
+  },
+  {
+   "fecha": "2026-12-03",
+   "actos": 357,
+   "fuentes": 26,
+   "errores": 44
+  },
+  {
+   "fecha": "2026-12-04",
+   "actos": 347,
+   "fuentes": 26,
+   "errores": 51
+  },
+  {
+   "fecha": "2026-12-05",
+   "actos": 339,
+   "fuentes": 25,
+   "errores": 47
+  },
+  {
+   "fecha": "2026-12-06",
+   "actos": 331,
+   "fuentes": 25,
+   "errores": 48
+  },
+  {
+   "fecha": "2026-12-07",
+   "actos": 333,
+   "fuentes": 25,
+   "errores": 46
+  },
+  {
+   "fecha": "2026-12-08",
+   "actos": 305,
+   "fuentes": 27,
+   "errores": 57
+  },
+  {
+   "fecha": "2026-12-09",
+   "actos": 330,
+   "fuentes": 26,
+   "errores": 44
+  },
+  {
+   "fecha": "2026-12-10",
+   "actos": 331,
+   "fuentes": 26,
+   "errores": 42
+  },
+  {
+   "fecha": "2026-12-11",
+   "actos": 306,
+   "fuentes": 28,
+   "errores": 50
+  },
+  {
+   "fecha": "2026-12-12",
+   "actos": 305,
+   "fuentes": 24,
+   "errores": 44
+  },
+  {
+   "fecha": "2026-12-13",
+   "actos": 279,
+   "fuentes": 24,
+   "errores": 47
+  },
+  {
+   "fecha": "2026-12-14",
+   "actos": 279,
+   "fuentes": 23,
+   "errores": 49
+  },
+  {
+   "fecha": "2026-12-16",
+   "actos": 227,
+   "fuentes": 20,
+   "errores": 50
+  },
+  {
+   "fecha": "2026-12-17",
+   "actos": 288,
+   "fuentes": 21,
+   "errores": 50
+  },
+  {
+   "fecha": "2026-12-18",
+   "actos": 228,
+   "fuentes": 19,
+   "errores": 49
+  },
+  {
+   "fecha": "2026-12-19",
+   "actos": 208,
+   "fuentes": 18,
+   "errores": 107
+  },
+  {
+   "fecha": "2026-12-20",
+   "actos": 199,
+   "fuentes": 19,
+   "errores": 43
+  },
+  {
+   "fecha": "2026-12-21",
+   "actos": 196,
+   "fuentes": 20,
+   "errores": 44
+  }
+ ],
+ "problemas": [
+  {
+   "nombre": "Agenda cultural del Ayuntamiento de Mairena del Aljarafe",
+   "municipio": "Mairena del Aljarafe",
+   "error": "HTTP 404",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Agenda de Ocio y Tiempo Libre del Ayuntamiento de Carmona",
+   "municipio": "Carmona",
+   "error": "error de certificado TLS",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Agenda de eventos del Ayuntamiento de Mairena del Alcor",
+   "municipio": "Mairena del Alcor",
+   "error": "la página pide un captcha o una comprobación anti-robots",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Agenda municipal del Ayuntamiento de Castilleja del Campo",
+   "municipio": "Castilleja del Campo",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Agenda municipal del Ayuntamiento de Palomares del Río",
+   "municipio": "Palomares del Río",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Asociación Cultural Héroes de Cavite",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Asociación PAD - Profesionales de la Danza de Andalucía",
+   "municipio": "",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Asociación Sevilla Rol Week",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Assejazz - Jazz Sevilla",
+   "municipio": "Sevilla",
+   "error": "HTTP 429",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Avenida 5 Cines",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Biblioteca Pública José Manuel Lara",
+   "municipio": "Mairena del Alcor",
+   "error": "la página pide un captcha o una comprobación anti-robots",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Birimbao",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Casa de la Ciencia (CSIC)",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Cine Cervantes",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Club Victoria",
+   "municipio": "Sevilla",
+   "error": "HTTP 403",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Danza Mobile",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "El Correo de Andalucía - Cultura y Eventos",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Empire Games Sevilla (Torneos Magic, Warhammer y Juegos de Mesa)",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Entradas Ayuntamiento de Alcalá de Guadaíra",
+   "municipio": "Alcalá de Guadaíra",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Entradas.com (Giras Nacionales y Cartelera Sevilla)",
+   "municipio": "Sevilla",
+   "error": "tiempo de espera agotado",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Espacio Macera",
+   "municipio": "Sevilla",
+   "error": "HTTP 405",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Eventbrite Sevilla",
+   "municipio": "Sevilla",
+   "error": "HTTP 405",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Feria del Libro de Sevilla (FELISE)",
+   "municipio": "Sevilla",
+   "error": "HTTP 404",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Giglon (Ticketing Teatros y Salas Independientes Sevilla)",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "IMD - Instituto Municipal de Deportes",
+   "municipio": "Sevilla",
+   "error": "tiempo de espera agotado",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Isbilya Eventos",
+   "municipio": "Sevilla",
+   "error": "HTTP 403",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "JF Promotickets",
+   "municipio": "",
+   "error": "HTTP 403",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Júpiter Juegos Sevilla",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Palacio de San Telmo",
+   "municipio": "Sevilla",
+   "error": "HTTP 405",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Peña Flamenca El Arrabal",
+   "municipio": "Alcalá de Guadaíra",
+   "error": "HTTP 404",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Peña Flamenca La Soleá",
+   "municipio": "Alcalá de Guadaíra",
+   "error": "HTTP 404",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Red Municipal de Bibliotecas de Sevilla",
+   "municipio": "Sevilla",
+   "error": "no se encuentran actividades (.ep-event-card): ¿ha cambiado la web?",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Sala Cero Teatro",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Sala Custom",
+   "municipio": "Sevilla",
+   "error": "la página pide un captcha o una comprobación anti-robots",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Sala Flamenca Almoraima",
+   "municipio": "Sevilla",
+   "error": "la página pide un captcha o una comprobación anti-robots",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Tablao El Arenal",
+   "municipio": "Sevilla",
+   "error": "tiempo de espera agotado",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Tablao Flamenco Los Gallos (Santa Cruz)",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Tomateatro",
+   "municipio": "Sevilla",
+   "error": "HTTP 404",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Tomaticket (Venta Entradas Conciertos y Teatro Sevilla)",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Viral Agenda Sevilla (Buscador Cultural Multidisciplinar)",
+   "municipio": "Sevilla",
+   "error": "HTTP 403",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Viva Sevilla / Andalucía Información (Cultura y Fiestas)",
+   "municipio": "Sevilla",
+   "error": "HTTP 403",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  }
+ ]
+}

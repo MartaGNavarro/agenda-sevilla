@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estado de la actualización · Agenda Cultural Sevilla</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Agenda Cultural <span>Sevilla</span></h1>
+      <p class="sub">Estado de la actualización diaria: cuántos actos hay y qué fuentes han fallado.</p>
+    </div>
+    <nav class="tabs">
+      <a href="./">Agenda</a>
+      <a href="estado.html" aria-current="page">Estado</a>
+    </nav>
+  </header>
+  <div class="sim" id="estado"><p class="cuenta">Cargando…</p></div>
+  <footer>Cada mañana se leen las agendas de las fuentes verificadas del catálogo. Una fuente que falla conserva sus actos del último día bueno durante 3 días; después desaparecen de la agenda hasta que vuelve a funcionar.</footer>
+</div>
+<script>
+const MESL=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fc=s=>{const [y,m,d]=s.split("-").map(Number);return d+" "+MESL[m-1].slice(0,3);};
+fetch("datos/estado.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(E=>{
+  const g=new Date(E.generado);
+  const k=(v,l)=>`<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`;
+  const serie=E.serie.slice(-30), mx=Math.max(1,...serie.map(s=>s.actos));
+  const prev=E.serie.length>7?E.serie[E.serie.length-8]:null;
+  const dif=prev?E.total-prev.actos:null;
+  document.getElementById("estado").innerHTML=`
+  <div><h2>Hoy</h2>
+  <p class="cuenta">Actualizado el ${g.getDate()} de ${MESL[g.getMonth()]} a las ${String(g.getHours()).padStart(2,"0")}:${String(g.getMinutes()).padStart(2,"0")}</p>
+  <div class="kpis">${k(E.total,"actos en la agenda (próximos 60 días)")}${k(E.fuentes_con_actos+" de "+E.fuentes_rastreadas,"fuentes que se leen cada día y han dado actos")}${k(E.fuentes_con_error,"fuentes que han dado error")}${dif===null?"":k((dif>0?"+":"")+dif,"actos respecto a hace una semana")}</div>
+  <p class="pie">El catálogo tiene ${E.fuentes_verificadas} fuentes verificadas. Cada día se intenta leer ${E.fuentes_rastreadas}; otras comparten agenda con alguna de esas, y ${E.fuentes_sin_lector} publican en webs que el programa todavía no sabe leer.</p></div>
+  <div><h2>Actos en la agenda, día a día</h2>
+  <div class="serie" role="img" aria-label="Actos válidos por día en los últimos ${serie.length} días">${serie.map(s=>`<span style="height:${(s.actos/mx*100).toFixed(1)}%" title="${fc(s.fecha)}: ${s.actos} actos de ${s.fuentes} fuentes"></span>`).join("")}</div>
+  <div class="ejes"><span>${serie.length?fc(serie[0].fecha):""}</span><span>máx. ${mx}</span><span>${serie.length?fc(serie[serie.length-1].fecha):""}</span></div></div>
+  <div><h2>Fuentes con problemas (${E.problemas.length})</h2>
+  ${E.problemas.length?`<div class="tabla"><table><thead><tr><th>Fuente</th><th>Municipio</th><th>Situación</th><th>Detalle</th></tr></thead><tbody>
+  ${E.problemas.map(p=>{const s=p.dias_sin_actos?`<span class="pill p-bloq">${p.dias_sin_actos}+ días sin actos</span>`:p.mantenidos?`<span class="pill p-parcial">Falla hoy; actos de días anteriores</span>`:`<span class="pill p-parcial">Error hoy</span>`;
+    return `<tr><td>${esc(p.nombre)}</td><td>${esc(p.municipio)}</td><td>${s}</td><td>${esc(p.error||p.nota)}</td></tr>`;}).join("")}
+  </tbody></table></div>`:`<p class="pie">Ninguna fuente ha fallado hoy.</p>`}</div>`;
+}).catch(()=>{document.getElementById("estado").innerHTML='<p class="pie">No se ha podido cargar el estado.</p>';});
+</script>
+</body>
+</html>

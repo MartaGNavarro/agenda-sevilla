@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agenda Cultural Sevilla</title>
+<meta name="description" content="Qué hacer en Sevilla y su área metropolitana: teatro, música, flamenco, exposiciones, cine y actividades familiares. Se actualiza cada día.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Agenda Cultural <span>Sevilla</span></h1>
+      <p class="sub">Qué hacer en Sevilla y su área metropolitana: teatro, música, flamenco, exposiciones, cine y actividades para toda la familia.</p>
+    </div>
+    <nav class="tabs">
+      <a href="./" aria-current="page">Agenda</a>
+      <a href="estado.html">Estado</a>
+    </nav>
+  </header>
+  <p class="aviso"><b>Versión beta.</b> Los actos se recogen cada mañana, de forma automática, de las webs de teatros, salas, museos, ayuntamientos y otras entidades culturales. Antes de ir, confirma fecha y hora en el enlace de la fuente. <span id="actualizado"></span></p>
+  <section>
+    <div class="filtros">
+      <div class="fila">
+        <input id="q" type="search" placeholder="Buscar: flamenco, Lorca, cuentacuentos…" aria-label="Buscar">
+        <select id="mun" aria-label="Municipio"></select>
+      </div>
+      <div class="fila" id="rangos"></div>
+      <div class="fila" id="cats"></div>
+      <div class="fila"><span class="cuenta" id="cuenta">Cargando la agenda…</span></div>
+    </div>
+    <div class="encurso" id="encurso"></div>
+    <div class="dias" id="dias"></div>
+  </section>
+  <footer>Agenda Cultural Sevilla · Cada acto enlaza a la web que lo publica. <a href="estado.html">Cómo se ha actualizado hoy</a>.</footer>
+</div>
+<script>
+const DN=["dom","lun","mar","mié","jue","vie","sáb"], MES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+const MESL=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+const pd=s=>{const [y,m,d]=s.slice(0,10).split("-").map(Number);return new Date(y,m-1,d);};
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const addD=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x;};
+const norm=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const $=s=>document.querySelector(s);
+const fechaTxt=s=>{const d=pd(s);return d.getDate()+" "+MES[d.getMonth()];};
+let ev=[],HOY="",FIN="",CATS=[];
+const st={q:"",mun:"",r:"todo",cats:new Set()};
+try{const s=JSON.parse(localStorage.getItem("agenda-filtros")||"null");if(s){st.r=s.r||st.r;st.mun=s.mun||"";}}catch(e){}
+const guarda=()=>{try{localStorage.setItem("agenda-filtros",JSON.stringify({r:st.r,mun:st.mun}));}catch(e){}};
+
+function rango(id){
+  const h=pd(HOY);
+  if(id==="hoy")return[HOY,HOY];
+  if(id==="finde"){let s=h;while(![5,6,0].includes(s.getDay()))s=addD(s,1);let e=s;while(e.getDay()!==0)e=addD(e,1);return[iso(s),iso(e)];}
+  if(id==="semana")return[HOY,iso(addD(h,6))];
+  return[HOY,FIN];
+}
+function chip(txt,pressed,fn){const b=document.createElement("button");b.className="chip";b.type="button";b.textContent=txt;b.setAttribute("aria-pressed",pressed);b.onclick=fn;return b;}
+function pintaFiltros(){
+  const R=[["hoy","Hoy"],["finde","Este fin de semana"],["semana","Próximos 7 días"],["todo","Hasta el "+pd(FIN).getDate()+" de "+MESL[pd(FIN).getMonth()]]];
+  $("#rangos").replaceChildren(...R.map(([id,t])=>chip(t,st.r===id,()=>{st.r=id;guarda();pintaFiltros();pinta();})));
+  $("#cats").replaceChildren(chip("Todo",st.cats.size===0,()=>{st.cats.clear();pintaFiltros();pinta();}),
+    ...CATS.map(k=>chip(k,st.cats.has(k),()=>{st.cats.has(k)?st.cats.delete(k):st.cats.add(k);pintaFiltros();pinta();})));
+}
+function enlace(e,el){if(e.u){const k=document.createElement("a");k.href=e.u;k.target="_blank";k.rel="noopener";k.textContent=e.s?"Fuente: "+e.s:"Ver en la web de origen";el.append(k);}}
+function tarjeta(e){
+  const a=document.createElement("article");a.className="acto";
+  const h=document.createElement("div");h.className="hora";h.textContent=e.h||"—";
+  const b=document.createElement("div");
+  const t=document.createElement("h3");t.textContent=e.t;
+  const meta=document.createElement("div");meta.className="meta";
+  const c=document.createElement("span");c.className="cat";c.textContent=e.c;
+  const l=document.createElement("span");l.textContent=(e.l||"Lugar sin indicar")+" · "+e.m;
+  meta.append(c,l);
+  if(e.f!==e.d){const r=document.createElement("span");r.textContent="Hasta el "+fechaTxt(e.f);meta.append(r);}
+  if(e.n>1){const r=document.createElement("span");r.textContent=e.n+" sesiones";meta.append(r);}
+  enlace(e,meta);
+  b.append(t,meta);a.append(h,b);return a;
+}
+function pinta(){
+  const [ini,fin]=rango(st.r);
+  const pasa=e=>(!st.mun||e.m===st.mun)&&(st.cats.size===0||st.cats.has(e.c))&&(!st.q||e.bus.includes(st.q))&&e.d<=fin&&e.f>=ini;
+  const sel=ev.filter(pasa);
+  const largos=sel.filter(e=>e.largo),sueltos=sel.filter(e=>!e.largo);
+  $("#cuenta").textContent=sel.length+" actos · "+fechaTxt(ini)+(ini!==fin?" – "+fechaTxt(fin):"");
+  const enc=$("#encurso");enc.replaceChildren();
+  if(largos.length){
+    const h=document.createElement("h2");h.textContent="Exposiciones, ciclos y temporadas en curso";
+    const car=document.createElement("div");car.className="carrusel";
+    largos.forEach(e=>{const d=document.createElement(e.u?"a":"div");d.className="largo";if(e.u){d.href=e.u;d.target="_blank";d.rel="noopener";}
+      const b=document.createElement("b");b.textContent=e.t;const s=document.createElement("small");s.textContent=(e.l||"Lugar sin indicar")+" · "+e.m+" · hasta el "+fechaTxt(e.f);d.append(b,s);car.append(d);});
+    enc.append(h,car);
+  }
+  const porDia={};
+  sueltos.forEach(e=>{const k=e.d<ini?ini:e.d;(porDia[k]=porDia[k]||[]).push(e);});
+  const cont=$("#dias");cont.replaceChildren();
+  const dias=Object.keys(porDia).sort();
+  if(!dias.length&&!largos.length){const v=document.createElement("p");v.className="vacio";v.textContent="No hay actos con estos filtros. Prueba con otro municipio, otra fecha o quita alguna categoría.";cont.append(v);return;}
+  dias.forEach(k=>{
+    const d=pd(k),s=document.createElement("section");s.className="dia";
+    const f=document.createElement("div");f.className="fecha";
+    f.innerHTML='<div class="dn"></div><div class="num"></div><div class="mes"></div>';
+    f.children[0].textContent=k===HOY?"hoy":DN[d.getDay()];f.children[1].textContent=d.getDate();f.children[2].textContent=MES[d.getMonth()];
+    const a=document.createElement("div");a.className="actos";
+    porDia[k].sort((x,y)=>(x.h||"99").localeCompare(y.h||"99")).forEach(e=>a.append(tarjeta(e)));
+    s.append(f,a);cont.append(s);
+  });
+}
+fetch("datos/eventos.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(D=>{
+  const hoyReal=iso(new Date());
+  HOY=hoyReal>D.ventana.desde?hoyReal:D.ventana.desde;FIN=D.ventana.hasta;
+  ev=D.actos.map(a=>{const d=a.inicio.slice(0,10);let f=(a.fin||a.inicio).slice(0,10);if(f<d)f=d;
+    const e={t:a.titulo,d,f,h:a.inicio.length>10?a.inicio.slice(11,16):"",l:a.lugar,m:a.municipio||"",c:a.categoria||"Otros",u:a.url,s:a.fuente,n:a.sesiones||1};
+    e.largo=(pd(f)-pd(d))/864e5>=3;e.bus=norm(e.t+" "+e.l+" "+e.m+" "+e.s);return e;}).filter(e=>e.f>=HOY);
+  CATS=[...new Set(ev.map(e=>e.c))].sort((a,b)=>a==="Otros"?1:b==="Otros"?-1:a.localeCompare(b,"es"));
+  const muns=[...new Set(ev.map(e=>e.m).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
+  const m=$("#mun");m.append(new Option("Todos los municipios",""));muns.forEach(x=>m.append(new Option(x,x)));
+  if(!muns.includes(st.mun))st.mun="";m.value=st.mun;
+  m.onchange=()=>{st.mun=m.value;guarda();pinta();};
+  $("#q").oninput=e=>{st.q=norm(e.target.value.trim());pinta();};
+  const g=new Date(D.generado);
+  $("#actualizado").textContent="Última actualización: "+g.getDate()+" de "+MESL[g.getMonth()]+" a las "+String(g.getHours()).padStart(2,"0")+":"+String(g.getMinutes()).padStart(2,"0")+".";
+  pintaFiltros();pinta();
+}).catch(()=>{$("#cuenta").textContent="No se ha podido cargar la agenda. Vuelve a intentarlo en unos minutos.";});
+</script>
+</body>
+</html>
