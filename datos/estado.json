@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-21T13:24:43+01:00",
+ "generado": "2026-12-29T14:39:55+01:00",
  "total": 196,
- "fuentes_verificadas": 396,
- "fuentes_rastreadas": 90,
- "fuentes_sin_lector": 242,
- "fuentes_con_actos": 20,
- "fuentes_con_error": 41,
+ "fuentes_verificadas": 397,
+ "fuentes_rastreadas": 89,
+ "fuentes_sin_lector": 244,
+ "fuentes_con_actos": 21,
+ "fuentes_con_error": 40,
  "serie": [
   {
    "fecha": "2026-11-18",
@@ -198,9 +198,297 @@
    "actos": 196,
    "fuentes": 20,
    "errores": 44
+  },
+  {
+   "fecha": "2026-12-22",
+   "actos": 200,
+   "fuentes": 21,
+   "errores": 43
+  },
+  {
+   "fecha": "2026-12-23",
+   "actos": 197,
+   "fuentes": 21,
+   "errores": 46
+  },
+  {
+   "fecha": "2026-12-24",
+   "actos": 196,
+   "fuentes": 21,
+   "errores": 48
+  },
+  {
+   "fecha": "2026-12-25",
+   "actos": 191,
+   "fuentes": 21,
+   "errores": 45
+  },
+  {
+   "fecha": "2026-12-26",
+   "actos": 191,
+   "fuentes": 20,
+   "errores": 48
+  },
+  {
+   "fecha": "2026-12-27",
+   "actos": 189,
+   "fuentes": 20,
+   "errores": 47
+  },
+  {
+   "fecha": "2026-12-28",
+   "actos": 197,
+   "fuentes": 21,
+   "errores": 56
+  },
+  {
+   "fecha": "2026-12-29",
+   "actos": 196,
+   "fuentes": 21,
+   "errores": 43
   }
  ],
  "problemas": [
+  {
+   "nombre": "Agrupación Fotográfica Diagonal3",
+   "municipio": "Bormujos",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Athenaica Ediciones",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "B3",
+   "municipio": "Dos Hermanas",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Casa del Arte Flamenco Antonio Mairena",
+   "municipio": "Mairena del Alcor",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Centro Cultural Tomás de Ybarra",
+   "municipio": "Tomares",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Centro Cívico Las Columnas (Casa de las Columnas)",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Centro TNT / Atalaya",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Centro de Creación Coreográfica de Andalucía",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Ciclo Flamenco y Gitano de Utrera",
+   "municipio": "Utrera",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Circuito Sevilla Flamenca (Diputación de Sevilla y Federación de Peñas)",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Convento de Santa Isabel (conciertos)",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Elysium",
+   "municipio": "Alcalá de Guadaíra",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Enclave Monumental San Isidoro del Campo",
+   "municipio": "Santiponce",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Estadio Olímpico Isla de la Cartuja (conciertos)",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "FeMÀS - Festival de Música Antigua de Sevilla",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Festival Internacional Escena Mobile de Arte y Diversidad",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Festival Tacón Flamenco",
+   "municipio": "Utrera",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Festival de Música Colegios Buen Pastor y St. Mary's School",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Live Sur Stadium",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Palacio de Gandul",
+   "municipio": "Alcalá de Guadaíra",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Palacio de la Música (Villanueva del Ariscal)",
+   "municipio": "Villanueva del Ariscal",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Peña Cultural Flamenca Tomares",
+   "municipio": "Tomares",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Peña Cultural Flamenca el Carbonerillo",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Peña Cultural Flamenca «Curro de Utrera»",
+   "municipio": "Utrera",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Peña Flamenca Bellavista – La Fragua",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Peña Flamenca Cerro del Águila",
+   "municipio": "Sevilla",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Red Municipal de Bibliotecas de Sevilla",
+   "municipio": "Sevilla",
+   "error": "no se encuentran actividades (.ep-event-card): ¿ha cambiado la web?",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Sala Cero Teatro",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Teatro Municipal Antonio Machado",
+   "municipio": "El Viso del Alcor",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Teatro de la Villa de Umbrete",
+   "municipio": "Umbrete",
+   "error": "",
+   "dias_sin_actos": 7,
+   "mantenidos": false,
+   "nota": ""
+  },
   {
    "nombre": "Agenda cultural del Ayuntamiento de Mairena del Aljarafe",
    "municipio": "Mairena del Aljarafe",
@@ -236,6 +524,14 @@
   {
    "nombre": "Agenda municipal del Ayuntamiento de Palomares del Río",
    "municipio": "Palomares del Río",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Agenda municipal del Ayuntamiento de Salteras",
+   "municipio": "Salteras",
    "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
@@ -340,7 +636,7 @@
   {
    "nombre": "Empire Games Sevilla (Torneos Magic, Warhammer y Juegos de Mesa)",
    "municipio": "Sevilla",
-   "error": "robots.txt no permite rastrear esta dirección",
+   "error": "HTTP 403",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
@@ -450,22 +746,6 @@
    "nota": ""
   },
   {
-   "nombre": "Red Municipal de Bibliotecas de Sevilla",
-   "municipio": "Sevilla",
-   "error": "no se encuentran actividades (.ep-event-card): ¿ha cambiado la web?",
-   "dias_sin_actos": 0,
-   "mantenidos": false,
-   "nota": ""
-  },
-  {
-   "nombre": "Sala Cero Teatro",
-   "municipio": "Sevilla",
-   "error": "robots.txt no permite rastrear esta dirección",
-   "dias_sin_actos": 0,
-   "mantenidos": false,
-   "nota": ""
-  },
-  {
    "nombre": "Sala Custom",
    "municipio": "Sevilla",
    "error": "la página pide un captcha o una comprobación anti-robots",
@@ -477,22 +757,6 @@
    "nombre": "Sala Flamenca Almoraima",
    "municipio": "Sevilla",
    "error": "la página pide un captcha o una comprobación anti-robots",
-   "dias_sin_actos": 0,
-   "mantenidos": false,
-   "nota": ""
-  },
-  {
-   "nombre": "Tablao El Arenal",
-   "municipio": "Sevilla",
-   "error": "tiempo de espera agotado",
-   "dias_sin_actos": 0,
-   "mantenidos": false,
-   "nota": ""
-  },
-  {
-   "nombre": "Tablao Flamenco Los Gallos (Santa Cruz)",
-   "municipio": "Sevilla",
-   "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
