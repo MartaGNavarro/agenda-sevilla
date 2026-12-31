@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-30T13:22:09+01:00",
- "total": 204,
+ "generado": "2026-12-31T13:45:56+01:00",
+ "total": 195,
  "fuentes_verificadas": 393,
- "fuentes_rastreadas": 82,
- "fuentes_sin_lector": 245,
- "fuentes_con_actos": 28,
+ "fuentes_rastreadas": 81,
+ "fuentes_sin_lector": 246,
+ "fuentes_con_actos": 27,
  "fuentes_con_error": 33,
  "serie": [
   {
@@ -252,6 +252,12 @@
    "actos": 204,
    "fuentes": 28,
    "errores": 36
+  },
+  {
+   "fecha": "2026-12-31",
+   "actos": 195,
+   "fuentes": 27,
+   "errores": 36
   }
  ],
  "problemas": [
@@ -378,7 +384,7 @@
   {
    "nombre": "Casa de la Ciencia (CSIC)",
    "municipio": "Sevilla",
-   "error": "robots.txt no permite rastrear esta dirección",
+   "error": "tiempo de espera agotado",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
@@ -411,14 +417,6 @@
    "nombre": "El Correo de Andalucía - Cultura y Eventos",
    "municipio": "Sevilla",
    "error": "robots.txt no permite rastrear esta dirección",
-   "dias_sin_actos": 0,
-   "mantenidos": false,
-   "nota": ""
-  },
-  {
-   "nombre": "Empire Games Sevilla (Torneos Magic, Warhammer y Juegos de Mesa)",
-   "municipio": "Sevilla",
-   "error": "HTTP 403",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
@@ -491,6 +489,14 @@
    "nombre": "Júpiter Juegos Sevilla",
    "municipio": "Sevilla",
    "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Orquesta Barroca de Sevilla (OBS)",
+   "municipio": "Sevilla",
+   "error": "tiempo de espera agotado",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
