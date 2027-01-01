@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-31T13:45:56+01:00",
- "total": 195,
+ "generado": "2027-01-01T14:16:00+01:00",
+ "total": 190,
  "fuentes_verificadas": 393,
- "fuentes_rastreadas": 81,
- "fuentes_sin_lector": 246,
- "fuentes_con_actos": 27,
- "fuentes_con_error": 33,
+ "fuentes_rastreadas": 88,
+ "fuentes_sin_lector": 239,
+ "fuentes_con_actos": 25,
+ "fuentes_con_error": 41,
  "serie": [
   {
    "fecha": "2026-11-18",
@@ -258,6 +258,12 @@
    "actos": 195,
    "fuentes": 27,
    "errores": 36
+  },
+  {
+   "fecha": "2027-01-01",
+   "actos": 190,
+   "fuentes": 25,
+   "errores": 45
   }
  ],
  "problemas": [
@@ -298,14 +304,6 @@
    "municipio": "Umbrete",
    "error": "",
    "dias_sin_actos": 7,
-   "mantenidos": false,
-   "nota": ""
-  },
-  {
-   "nombre": "Agenda de Ocio y Tiempo Libre del Ayuntamiento de Carmona",
-   "municipio": "Carmona",
-   "error": "error de certificado TLS",
-   "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
   },
@@ -366,6 +364,14 @@
    "nota": ""
   },
   {
+   "nombre": "Ayuntamiento de Guillena - Área de Cultura (Otoño Cultural)",
+   "municipio": "Guillena",
+   "error": "tiempo de espera agotado",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
    "nombre": "Biblioteca Pública José Manuel Lara",
    "municipio": "Mairena del Alcor",
    "error": "la página pide un captcha o una comprobación anti-robots",
@@ -384,7 +390,39 @@
   {
    "nombre": "Casa de la Ciencia (CSIC)",
    "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Centro Cultural Flamenco Casa de la Memoria",
+   "municipio": "Sevilla",
    "error": "tiempo de espera agotado",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Centro Cívico La Estación",
+   "municipio": "Guillena",
+   "error": "tiempo de espera agotado",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Centro Cívico de Las Pajanosas",
+   "municipio": "Guillena",
+   "error": "tiempo de espera agotado",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Centro de Investigación y Recursos de las Artes Escénicas de Andalucía (CIRAE; antes CDAEA)",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
@@ -422,6 +460,14 @@
    "nota": ""
   },
   {
+   "nombre": "Empire Games Sevilla (Torneos Magic, Warhammer y Juegos de Mesa)",
+   "municipio": "Sevilla",
+   "error": "HTTP 403",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
    "nombre": "Entradas Ayuntamiento de Alcalá de Guadaíra",
    "municipio": "Alcalá de Guadaíra",
    "error": "robots.txt no permite rastrear esta dirección",
@@ -449,6 +495,14 @@
    "nombre": "Eventbrite Sevilla",
    "municipio": "Sevilla",
    "error": "HTTP 405",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Galería Rafael Ortiz",
+   "municipio": "Sevilla",
+   "error": "tiempo de espera agotado",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
@@ -494,14 +548,6 @@
    "nota": ""
   },
   {
-   "nombre": "Orquesta Barroca de Sevilla (OBS)",
-   "municipio": "Sevilla",
-   "error": "tiempo de espera agotado",
-   "dias_sin_actos": 0,
-   "mantenidos": false,
-   "nota": ""
-  },
-  {
    "nombre": "Palacio de San Telmo",
    "municipio": "Sevilla",
    "error": "HTTP 405",
@@ -534,6 +580,22 @@
    "nota": ""
   },
   {
+   "nombre": "Sala Multiusos de Torre de la Reina",
+   "municipio": "Guillena",
+   "error": "tiempo de espera agotado",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Tablao El Arenal",
+   "municipio": "Sevilla",
+   "error": "tiempo de espera agotado",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
    "nombre": "Tomateatro",
    "municipio": "Sevilla",
    "error": "HTTP 404",
@@ -543,6 +605,14 @@
   },
   {
    "nombre": "Tomaticket (Venta Entradas Conciertos y Teatro Sevilla)",
+   "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Univ. Pablo de Olavide - Extensión Cultural",
    "municipio": "Sevilla",
    "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
