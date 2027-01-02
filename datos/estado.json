@@ -1,11 +1,11 @@
 {
- "generado": "2027-01-01T14:16:00+01:00",
+ "generado": "2027-01-02T12:49:20+01:00",
  "total": 190,
  "fuentes_verificadas": 393,
- "fuentes_rastreadas": 88,
- "fuentes_sin_lector": 239,
+ "fuentes_rastreadas": 98,
+ "fuentes_sin_lector": 229,
  "fuentes_con_actos": 25,
- "fuentes_con_error": 41,
+ "fuentes_con_error": 51,
  "serie": [
   {
    "fecha": "2026-11-18",
@@ -264,6 +264,12 @@
    "actos": 190,
    "fuentes": 25,
    "errores": 45
+  },
+  {
+   "fecha": "2027-01-02",
+   "actos": 190,
+   "fuentes": 25,
+   "errores": 63
   }
  ],
  "problemas": [
@@ -310,7 +316,31 @@
   {
    "nombre": "Agenda de eventos del Ayuntamiento de Mairena del Alcor",
    "municipio": "Mairena del Alcor",
-   "error": "la página pide un captcha o una comprobación anti-robots",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Agenda municipal del Ayuntamiento de Benacazón",
+   "municipio": "Benacazón",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Agenda municipal del Ayuntamiento de Castilleja de la Cuesta",
+   "municipio": "Castilleja de la Cuesta",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Agenda municipal del Ayuntamiento de Olivares",
+   "municipio": "Olivares",
+   "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
@@ -318,6 +348,22 @@
   {
    "nombre": "Agenda municipal del Ayuntamiento de Palomares del Río",
    "municipio": "Palomares del Río",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Agenda municipal del Ayuntamiento de Pilas",
+   "municipio": "Pilas",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Asociación Cultural Flamenca Pozo Nuevo",
+   "municipio": "Olivares",
    "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
@@ -356,6 +402,14 @@
    "nota": ""
   },
   {
+   "nombre": "Auditorio Municipal \"Fely Perejón\"",
+   "municipio": "Benacazón",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
    "nombre": "Avenida 5 Cines",
    "municipio": "Sevilla",
    "error": "robots.txt no permite rastrear esta dirección",
@@ -364,9 +418,9 @@
    "nota": ""
   },
   {
-   "nombre": "Ayuntamiento de Guillena - Área de Cultura (Otoño Cultural)",
-   "municipio": "Guillena",
-   "error": "tiempo de espera agotado",
+   "nombre": "Biblioteca Municipal",
+   "municipio": "Castilleja de la Cuesta",
+   "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
@@ -374,7 +428,7 @@
   {
    "nombre": "Biblioteca Pública José Manuel Lara",
    "municipio": "Mairena del Alcor",
-   "error": "la página pide un captcha o una comprobación anti-robots",
+   "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
@@ -396,32 +450,32 @@
    "nota": ""
   },
   {
-   "nombre": "Centro Cultural Flamenco Casa de la Memoria",
-   "municipio": "Sevilla",
-   "error": "tiempo de espera agotado",
+   "nombre": "Casa de la Cultura",
+   "municipio": "Pilas",
+   "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
   },
   {
-   "nombre": "Centro Cívico La Estación",
-   "municipio": "Guillena",
-   "error": "tiempo de espera agotado",
+   "nombre": "Casa de la Cultura 1º de Mayo",
+   "municipio": "Santiponce",
+   "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
   },
   {
-   "nombre": "Centro Cívico de Las Pajanosas",
-   "municipio": "Guillena",
-   "error": "tiempo de espera agotado",
+   "nombre": "Casa de la Juventud",
+   "municipio": "Pilas",
+   "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
   },
   {
-   "nombre": "Centro de Investigación y Recursos de las Artes Escénicas de Andalucía (CIRAE; antes CDAEA)",
-   "municipio": "Sevilla",
+   "nombre": "Centro Cultural \"Rafael Laureano\"",
+   "municipio": "Benacazón",
    "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
@@ -500,9 +554,17 @@
    "nota": ""
   },
   {
-   "nombre": "Galería Rafael Ortiz",
-   "municipio": "Sevilla",
-   "error": "tiempo de espera agotado",
+   "nombre": "Feria de la Cultura de Pilas",
+   "municipio": "Pilas",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Festival de Teatro de Calle de Palomares del Río",
+   "municipio": "Palomares del Río",
+   "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
@@ -510,6 +572,14 @@
   {
    "nombre": "Giglon (Ticketing Teatros y Salas Independientes Sevilla)",
    "municipio": "Sevilla",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Hacienda Ulloa (Casa de la Cultura y Sala de Exposiciones)",
+   "municipio": "Palomares del Río",
    "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
@@ -556,6 +626,14 @@
    "nota": ""
   },
   {
+   "nombre": "Peña Flamenca El Búcaro",
+   "municipio": "La Rinconada",
+   "error": "HTTP 503",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
    "nombre": "RockAndaluz Producciones",
    "municipio": "Sevilla",
    "error": "HTTP 403",
@@ -580,17 +658,25 @@
    "nota": ""
   },
   {
-   "nombre": "Sala Multiusos de Torre de la Reina",
-   "municipio": "Guillena",
+   "nombre": "Tablao El Arenal",
+   "municipio": "Sevilla",
    "error": "tiempo de espera agotado",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
   },
   {
-   "nombre": "Tablao El Arenal",
-   "municipio": "Sevilla",
-   "error": "tiempo de espera agotado",
+   "nombre": "Teatro Municipal Carlos Álvarez Novoa",
+   "municipio": "Palomares del Río",
+   "error": "robots.txt no permite rastrear esta dirección",
+   "dias_sin_actos": 0,
+   "mantenidos": false,
+   "nota": ""
+  },
+  {
+   "nombre": "Teatro Romero San Juan",
+   "municipio": "San Juan de Aznalfarache",
+   "error": "HTTP 503",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
@@ -612,17 +698,17 @@
    "nota": ""
   },
   {
-   "nombre": "Univ. Pablo de Olavide - Extensión Cultural",
+   "nombre": "Viral Agenda Sevilla (Buscador Cultural Multidisciplinar)",
    "municipio": "Sevilla",
-   "error": "robots.txt no permite rastrear esta dirección",
+   "error": "HTTP 403",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
   },
   {
-   "nombre": "Viral Agenda Sevilla (Buscador Cultural Multidisciplinar)",
-   "municipio": "Sevilla",
-   "error": "HTTP 403",
+   "nombre": "XXXI Ciclo de Música Antigua y Clásica de Santiponce",
+   "municipio": "Santiponce",
+   "error": "robots.txt no permite rastrear esta dirección",
    "dias_sin_actos": 0,
    "mantenidos": false,
    "nota": ""
